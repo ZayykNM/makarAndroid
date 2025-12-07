@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal">
+
+    <Button
+        android:id="@+id/rotatecenter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Вращение по центру"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/rotatecorner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Вращение по углу"
+        android:layout_marginBottom="32dp"/>
+
+    <!--
+         src="@android:drawable/sym_def_app_icon" стандартная иконка зеленого робота
+         можно заменить на свою @drawable/my_image
+    -->
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:src="@android:drawable/sym_def_app_icon" />
+
+</LinearLayout>

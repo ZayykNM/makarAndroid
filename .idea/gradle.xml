@@ -11,12 +11,21 @@
           <set>
             <option value="$PROJECT_DIR$" />
             <option value="$PROJECT_DIR$/app" />
+            <option value="$PROJECT_DIR$/app/p08" />
+            <option value="$PROJECT_DIR$/app/p082" />
+            <option value="$PROJECT_DIR$/l08" />
             <option value="$PROJECT_DIR$/p01firstproject" />
             <option value="$PROJECT_DIR$/p02" />
             <option value="$PROJECT_DIR$/p03" />
             <option value="$PROJECT_DIR$/p05" />
             <option value="$PROJECT_DIR$/p06" />
             <option value="$PROJECT_DIR$/p07" />
+            <option value="$PROJECT_DIR$/p09" />
+            <option value="$PROJECT_DIR$/p10" />
+            <option value="$PROJECT_DIR$/p11" />
+            <option value="$PROJECT_DIR$/p12" />
+            <option value="$PROJECT_DIR$/p13" />
+            <option value="$PROJECT_DIR$/p14morsetrainer" />
           </set>
         </option>
       </GradleProjectSettings>
